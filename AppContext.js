@@ -12,7 +12,7 @@ export function AppProvider({ children }) {
     name: 'Joven V. Coranes',
     favoriteAnime: 'Dragon Ball',
     favoriteHero: 'Kagura',
-    theme: 'orange',
+    theme: 'orange, blue',
   });
   const [saving, setSaving] = useState(false);
 
