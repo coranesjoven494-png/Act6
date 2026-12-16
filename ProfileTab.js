@@ -40,7 +40,7 @@ export default function ProfileTab() {
       <Text style={styles.label}>Name</Text>
       <TextInput style={styles.input} value={name} onChangeText={setName} />
 
-      <Text style={styles.label}>Favorite anime</Text>
+      <Text style={styles.label}>Favorite Anime</Text>
       <TextInput
         style={styles.input}
         value={favoriteAnime}
