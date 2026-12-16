@@ -9,7 +9,7 @@ export const themes = {
 
 export function AppProvider({ children }) {
   const [profile, setProfile] = useState({
-    name: 'Coranes, Joven',
+    name: 'Coranes, Joven V.',
     favoriteAnime: 'Demon Slayer',
     favoriteHero: 'Novaria',
     theme: 'orange, blue',
