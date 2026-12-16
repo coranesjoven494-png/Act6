@@ -11,7 +11,7 @@ export function AppProvider({ children }) {
   const [profile, setProfile] = useState({
     name: 'Joven V. Coranes',
     favoriteAnime: 'Dragon Ball',
-    favoriteHero: 'Kagura',
+    favoriteHero: 'Novaria',
     theme: 'orange, blue',
   });
   const [saving, setSaving] = useState(false);
