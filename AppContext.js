@@ -1,0 +1,32 @@
+import React, { createContext, useState } from 'react';
+
+export const AppContext = createContext();
+
+export const themes = {
+  orange: '#FF8A00',
+  blue: '#1E6FD9',
+};
+
+export function AppProvider({ children }) {
+  const [profile, setProfile] = useState({
+    name: 'Joven V. Coranes',
+    favoriteAnime: 'Dragon Ball',
+    favoriteHero: 'Kagura',
+    theme: 'orange',
+  });
+  const [saving, setSaving] = useState(false);
+
+  const saveProfile = (newProfile) => {
+    setSaving(true);
+    setTimeout(() => {
+      setProfile(newProfile);
+      setSaving(false);
+    }, 1000);
+  };
+
+  return (
+    <AppContext.Provider value={{ profile, saving, saveProfile }}>
+      {children}
+    </AppContext.Provider>
+  );
+}
