@@ -47,7 +47,7 @@ export default function ProfileTab() {
         onChangeText={setFavoriteAnime}
       />
 
-      <Text style={styles.label}>Favorite Mobile Legends hero</Text>
+      <Text style={styles.label}>Favorite MLBB hero</Text>
       <TextInput
         style={styles.input}
         value={favoriteHero}
